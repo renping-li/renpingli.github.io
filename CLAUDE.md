@@ -56,4 +56,5 @@ Note: `_config.yml` is NOT auto-reloaded by `jekyll serve`; restart the server a
 - Publication/talk filenames: `YYYY-MM-DD-url-slug.md`
 - YAML front matter must HTML-escape special characters (`&amp;`, `&quot;`, `&#39;`)
 - MathJax is enabled for math rendering (`$...$` inline, `$$...$$` display)
+- Conference names on the CV and the site never carry an edition number (Renping, 2026-12-16). Write "Young Scholars Finance Consortium at TAMU" and "Annual Municipal Finance Conference", never "11th ..." or "13th ...". An ordinal that is part of the conference's own title stays ("Financial Intermediation in the 3rd Millennium"). Each year's line stays in alphabetical order after the ordinal is dropped.
 - Collections use `permalink: /:collection/:path/` pattern
