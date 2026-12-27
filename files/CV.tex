@@ -14,6 +14,10 @@
 \usepackage[T1]{fontenc}
 \usepackage[sc,osf]{mathpazo}
 \usepackage{lmodern}
+% Semibold italic (journal names via \emph{\sbweight ...}) uses LM Roman Demi Oblique,
+% as TeX Live 2023 did by default; TeX Live 2025+ otherwise falls back to plain italic.
+{\fontencoding{T1}\fontfamily{lmr}\selectfont}
+\DeclareFontShape{T1}{lmr}{sb}{it}{<->ssub * lmr/b/sl}{}
 %\renewcommand\rmdefault{lmss}
 
 % Set your name here
@@ -195,7 +199,7 @@
 \item{\textit{Conference and Workshop Presentations}}
 \begin{tabularx}{\linewidth}{@{}l@{\quad}X@{}}
 \\[-0.8em]
-2027: & AEA, EFA (Philadelphia), Young Scholars Finance Consortium at TAMU \\
+2027: & AEA, Arctic Finance Conference, EFA (Philadelphia), Young Scholars Finance Consortium at TAMU \\
 2026: & AFA, AI in Finance Conference (Dresden), AI in Finance Conference (Montréal), Finance Down Under Conference, NFA, Next-Gen AI and Autonomous Finance (NGAI) Workshop \\
 2025: & AEA Poster Session, AFA, AFA Poster Session, Bristol Workshop on Banking and Financial Intermediation, EFA (Philadelphia), Financial Intermediation in the 3rd Millennium: Perils and Pearls Conference, FIRS, Georgia Tech-Atlanta Fed Household Finance Conference$^{*}$, MFA, UD/Philly Fed Fintech \& Financial Institutions Conference, Virtual Municipal Finance Workshop, WEFIDEV-RFS-CEPR Conference \\
 2024: & Annual Municipal Finance Conference, CICF, EFA (Bratislava), European Winter Finance Summit$^{*}$, NBER Fall Household Finance Meeting, Nova School of Business and Economics Finance PhD Final Countdown, SFS Cavalcade North America, St.\;Louis Federal Reserve – WashU Olin Workshop$^{*}$, Weinberg/ECGI Corporate Governance Symposium, WFA$^{*}$ \\
@@ -236,7 +240,7 @@
 \item {\textit{Ad-Hoc Review Service}}
 \vspace{-0.5em}
 \begin{itemize}
-\item Journal of Corporate Finance $\times$ 2, Journal of Financial Economics, Review of Financial Studies $\times$ 2
+\item Journal of Corporate Finance $\times$ 2, Journal of Financial and Quantitative Analysis, Journal of Financial Economics, Review of Financial Studies $\times$ 2
 \end{itemize}
 
 \vspace{-0.5em}
@@ -278,7 +282,26 @@
 
 \begin{itemize}
 
-\item Financial Management (FINE 3010), Tulane University, Fall 2026, Fall 2025
+\item Fall 2026, Financial Management (FINE 3010), Tulane University
+\vspace{-0.5em}
+\begin{itemize}
+\item ``Overall, I would recommend this instructor''
+\begin{itemize}
+\item Mean: 4.4/5.0 (Section 01), 4.7/5.0 (Section 04), 4.5/5.0 (Section 05)
+\item Median: 5.0/5.0 (Section 01), 5.0/5.0 (Section 04), 5.0/5.0 (Section 05)
+\end{itemize}
+\end{itemize}
+
+\vspace{-0.5em}
+\item Fall 2025, Financial Management (FINE 3010), Tulane University
+\vspace{-0.5em}
+\begin{itemize}
+\item ``Overall, I would recommend this instructor''
+\begin{itemize}
+\item Mean: 3.7/5.0 (Section 07), 4.0/5.0 (Section 10)
+\item Median: 4.0/5.0 (Section 07), 4.0/5.0 (Section 10)
+\end{itemize}
+\end{itemize}
 
 \end{itemize}
 
@@ -351,7 +374,7 @@ Pre-PhD: & Graduate with Distinction awarded by Peking University, Graduate with
 
 \vspace{5mm}
 
-Last update: December 16, 2026
+Last update: December 27, 2026
 
 
 \end{document}
